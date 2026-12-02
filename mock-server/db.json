@@ -1,0 +1,45 @@
+{
+  "services": [
+    { "id": 1, "name": "House Cleaning", "icon": "🧹", "price": 250, "desc": "Full home cleaning service", "category": "cleaning" },
+    { "id": 2, "name": "Laundry & Ironing", "icon": "👕", "price": 180, "desc": "Wash, dry and iron clothes", "category": "laundry" },
+    { "id": 3, "name": "Gardening", "icon": "🌿", "price": 300, "desc": "Garden maintenance & plant care", "category": "garden" },
+    { "id": 4, "name": "Dishwashing", "icon": "🍽️", "price": 120, "desc": "Full kitchen dishwashing", "category": "cleaning" },
+    { "id": 5, "name": "Home Organization", "icon": "📦", "price": 200, "desc": "Declutter and organize spaces", "category": "organization" },
+    { "id": 6, "name": "Household Maintenance", "icon": "🔧", "price": 350, "desc": "General home repairs & upkeep", "category": "maintenance" },
+    { "id": 7, "name": "Carpentry", "icon": "🪚", "price": 400, "desc": "Furniture repair & woodwork", "category": "trade" },
+    { "id": 8, "name": "Mechanic", "icon": "🚗", "price": 450, "desc": "Vehicle servicing & repairs", "category": "trade" },
+    { "id": 9, "name": "Plumbing", "icon": "🚿", "price": 380, "desc": "Pipe repairs & installations", "category": "trade" },
+    { "id": 10, "name": "Electrical", "icon": "⚡", "price": 420, "desc": "Wiring & electrical fixes", "category": "trade" },
+    { "id": 11, "name": "Painting", "icon": "🎨", "price": 500, "desc": "Interior & exterior painting", "category": "trade" },
+    { "id": 12, "name": "Pest Control", "icon": "🐛", "price": 320, "desc": "Home pest extermination", "category": "maintenance" }
+  ],
+  "providers": [
+    { "id": 1, "name": "Thabo Mokoena", "service": "House Cleaning", "rating": 4.8, "jobs": 142, "location": "Johannesburg", "avatar": "TM", "verified": true, "available": true },
+    { "id": 2, "name": "Nomsa Dlamini", "service": "Laundry & Ironing", "rating": 4.9, "jobs": 98, "location": "Cape Town", "avatar": "ND", "verified": true, "available": true },
+    { "id": 3, "name": "Sipho Nkosi", "service": "Gardening", "rating": 4.7, "jobs": 76, "location": "Durban", "avatar": "SN", "verified": true, "available": false },
+    { "id": 4, "name": "Lerato Sithole", "service": "Carpentry", "rating": 4.6, "jobs": 55, "location": "Pretoria", "avatar": "LS", "verified": true, "available": true },
+    { "id": 5, "name": "Bongani Zulu", "service": "Mechanic", "rating": 4.5, "jobs": 203, "location": "Johannesburg", "avatar": "BZ", "verified": true, "available": true },
+    { "id": 6, "name": "Ayanda Khumalo", "service": "Plumbing", "rating": 4.8, "jobs": 119, "location": "Cape Town", "avatar": "AK", "verified": false, "available": true }
+  ],
+  "bookings": [
+    { "id": "BK001", "customer": "Jane Smith", "service": "House Cleaning", "provider": "Thabo Mokoena", "date": "2025-07-15", "time": "09:00", "status": "completed", "amount": 250 },
+    { "id": "BK002", "customer": "Mike Johnson", "service": "Gardening", "provider": "Sipho Nkosi", "date": "2025-07-16", "time": "08:00", "status": "pending", "amount": 300 },
+    { "id": "BK003", "customer": "Sarah Williams", "service": "Laundry & Ironing", "provider": "Nomsa Dlamini", "date": "2025-07-17", "time": "10:00", "status": "confirmed", "amount": 180 },
+    { "id": "BK004", "customer": "David Brown", "service": "Carpentry", "provider": "Lerato Sithole", "date": "2025-07-18", "time": "11:00", "status": "completed", "amount": 400 },
+    { "id": "BK005", "customer": "Lisa Davis", "service": "Mechanic", "provider": "Bongani Zulu", "date": "2025-07-19", "time": "14:00", "status": "cancelled", "amount": 450 }
+  ],
+  "applications": [
+    { "id": "AP001", "name": "Kagiso Molefe", "service": "Electrical", "location": "Soweto", "date": "2025-07-10", "status": "pending", "experience": "5 years" },
+    { "id": "AP002", "name": "Zanele Motha", "service": "House Cleaning", "location": "Sandton", "date": "2025-07-11", "status": "approved", "experience": "3 years" },
+    { "id": "AP003", "name": "Tebogo Nkwe", "service": "Painting", "location": "Midrand", "date": "2025-07-12", "status": "rejected", "experience": "2 years" },
+    { "id": "AP004", "name": "Precious Mahlangu", "service": "Pest Control", "location": "Centurion", "date": "2025-07-13", "status": "pending", "experience": "4 years" }
+  ],
+  "users": [
+    { "id": 1, "username": "admin", "password": "admin123", "role": "admin", "name": "Admin" },
+    { "id": 2, "username": "customer", "password": "cust123", "role": "customer", "name": "Jane" },
+    { "id": 3, "username": "provider", "password": "prov123", "role": "provider", "name": "Thabo" }
+  ],
+  "stats": [
+    { "id": 1, "totalProviders": 248, "totalCustomers": 1540, "completedJobs": 8920, "avgRating": 4.7 }
+  ]
+}
